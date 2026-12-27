@@ -45,6 +45,12 @@ useHead({
                     >règles de confidentialité de Google</a
                 >.
             </Text>
+            <Text>
+                Le même outil lit, avec le même accord, le nom de son compte
+                TikTok et les chiffres publics de ses vidéos : vues, mentions
+                j'aime, commentaires et partages. Il ne publie rien sur TikTok.
+                L'autorisation est conservée et supprimée de la même façon.
+            </Text>
             <Text>Contact : contact@guillaume-cazin.fr.</Text>
         </div>
     </Section>
