@@ -57,6 +57,10 @@ export default defineNuxtConfig({
             robots: false,
             sitemap: false,
         },
+        '/private-tools': {
+            robots: false,
+            sitemap: false,
+        },
         '/against-phishing/**': {
             redirect: {
                 to: 'https://hookless.gcazin.com/',
