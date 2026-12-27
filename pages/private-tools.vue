@@ -48,7 +48,8 @@ useHead({
             <Text>
                 Le même outil lit, avec le même accord, le nom de son compte
                 TikTok et les chiffres publics de ses vidéos : vues, mentions
-                j'aime, commentaires et partages. Il ne publie rien sur TikTok.
+                j'aime, commentaires et partages. Il y dépose aussi les vidéos
+                qu'il a validées, en brouillon : lui seul les publie.
                 L'autorisation est conservée et supprimée de la même façon.
             </Text>
             <Text>Contact : contact@guillaume-cazin.fr.</Text>
